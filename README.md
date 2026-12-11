@@ -92,8 +92,6 @@ This project is licensed under the [MIT License](LICENSE).
 ## 👨‍💻 Authors
 
 * Namburi Siri Lasya Priya – [nsiri369](https://github.com/nsiri369)
-* N.Sri Ramya-[sriramya](https://github.com/ramya231-tech)
-* Mona -[monanalam](https://github.com/MonaNalam)
 
 ---
 
